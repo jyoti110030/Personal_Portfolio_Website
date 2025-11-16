@@ -1,0 +1,156 @@
+/* ========= GLOBAL ========= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f4f7ff;
+    color: #2c2c2c;
+    line-height: 1.6;
+}
+
+/* ========= NAVIGATION ========= */
+header {
+    background: #182848;
+    padding: 20px 0;
+}
+
+.navbar {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* ========= HOME ========= */
+.home {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 70px 10%;
+}
+
+.home-text h1 {
+    font-size: 48px;
+    color: #182848;
+}
+
+.home-text span {
+    color: #4b6cb7;
+    
+}
+
+.home-text p {
+    font-size: 18px;
+    margin-top: 5px;
+}
+
+.btn {
+    
+    background: #4b6cb7;
+    color: white;
+    border-radius: 2px;
+    text-decoration: none;
+}
+
+.profile-img {
+    width: 260px;
+    border-radius: 50%;
+    border: 5px solid #4b6cb7;
+}
+
+/* ========= SECTIONS ========= */
+.section {
+    padding: 60px 10%;
+    background: white;
+    margin: 40px auto;
+    border-radius: 15px;
+    width: 80%;
+    box-shadow: 0 0 15px rgba(0,0,123,0.1);
+}
+
+.section-title {
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* ========= EDUCATION ========= */
+.edu-container {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+.edu-card {
+    width: 45%;
+    background: #f4f7ff;
+    padding: 20px;
+    border-left: 6px solid #4b6cb7;
+    border-radius: 10px;
+}
+
+.edu-card .icon {
+    width: 40px;
+    margin-bottom: 10px;
+}
+
+/* ========= PROJECTS ========= */
+.project-card {
+    display: flex;
+    gap: 20px;
+    background: #f4f7ff;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-left: 6px solid #ff6b6b;
+    border-radius: 10px;
+}
+
+.project-img {
+    width: 180px;
+    height: 120px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+/* ========= CONTACT ========= */
+.social-links {
+    list-style: none;
+}
+
+.social-links li a {
+    text-decoration: none;
+    color: #4b6cb7;
+    font-weight: 600;
+}
+
+/* ========= FOOTER ========= */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #182848;
+    color: white;
+}
